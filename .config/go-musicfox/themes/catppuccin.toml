@@ -23,7 +23,7 @@ menuTitle = "#f5c2e7"
 menuItem = "#cdd6f4"
 # 选中项前景色
 selectedItem = "#a6e3a1"
-selectedItemBg = "#89b4fa"
+# selectedItemBg = "#89b4fa"
 # 鼠标悬停颜色
 menuItemHover = "#b4befe"
 # 选中+悬停颜色
